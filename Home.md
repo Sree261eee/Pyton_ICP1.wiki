@@ -15,7 +15,6 @@ In the difference, I have mentioned two basic differences between python 2 and p
 Here I have replaced a word with another word using replace list.
 
 
-In this main code, I did reverse the string and removed last two letters of string.
 
 Here I am provided video link of ICP1:
 
