@@ -4,6 +4,8 @@ Welcome to the Pyton_ICP1 wiki!
 In this main code, I did reverse the string and removed last two letters of string.
 
 
+![](https://github.com/Sree261eee/Pyton_ICP1/blob/main/difference.JPG)
+
 In the difference, I have mentioned two basic differences between python 2 and python 3.
 
 
