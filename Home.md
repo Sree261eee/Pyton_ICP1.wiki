@@ -8,6 +8,8 @@ In the difference, I have mentioned two basic differences between python 2 and p
 
 
 
+![](https://github.com/Sree261eee/Pyton_ICP1/blob/main/replace.JPG)
+
 Here I have replaced a word with another word using replace list.
 
 
